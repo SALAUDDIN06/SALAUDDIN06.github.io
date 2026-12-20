@@ -5,7 +5,7 @@ export default function Footer() {
         <a href="#top" className="font-semibold text-neutral-800 dark:text-neutral-200 hover:text-accent transition-colors">
           Mohammed Salauddin
         </a>
-        <p>© 2026 Mohammed Salauddin · Hyderabad, India</p>
+        <p>Copyright © 2026 Mohammed Salauddin. All rights reserved.</p>
       </div>
     </footer>
   )
